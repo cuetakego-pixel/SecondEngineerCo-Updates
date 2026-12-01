@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.28</title>
-      <pubDate>Tue, 01 Dec 2026 20:50:39 +0000</pubDate>
-      <description><![CDATA[Fixes a roughly 9 second wait on every folder move in Zach's setup, the track preset step for sessions made from Zach's template, the Update button and typed start timecode, the click track's meter read into the tempo map, and Resume Setup.]]></description>
+      <title>Version 1.29</title>
+      <pubDate>Tue, 01 Dec 2026 21:03:04 +0000</pubDate>
+      <description><![CDATA[The click track's meter is read from its accents, including changes from one meter to another (4/4 to 3/4 and so on), and written into the tempo map. The Move to... step no longer loses about 9 seconds on every folder move.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.28.pkg"
-        sparkle:version="54"
-        sparkle:shortVersionString="1.28"
-        sparkle:edSignature="0d+2izekgndRIdNklAUeAs6dvFoLRec6eGOJmqqA67CQ4J6olb6Yq0irwQEVYpKjKZ1+v4iXB6O91ZJ9n4ERAA=="
-        length="23302348"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.29.pkg"
+        sparkle:version="55"
+        sparkle:shortVersionString="1.29"
+        sparkle:edSignature="ngOWtMlXNvkQINNDFpSR+O1q4U9Q/eECvLbbK1gKLz2VN9hafA3mTQjvB2zC9zE5A4ZzzJFUnuB6HMQBQTToCA=="
+        length="23329814"
         type="application/octet-stream" />
     </item>
   </channel>
