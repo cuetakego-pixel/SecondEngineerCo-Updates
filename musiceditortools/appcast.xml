@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.25</title>
-      <pubDate>Tue, 01 Dec 2026 20:22:07 +0000</pubDate>
-      <description><![CDATA[Update Preset Changes to Project is in the project bar on every tab; Pro Tools' Missing Files dialog is answered with Skip All then OK; Resume Setup picks up where an interrupted setup stopped; the permissions panel opens only the first time; the Tempo Map tab gets a green tick in Manual mode; setup times are logged.]]></description>
+      <title>Version 1.28</title>
+      <pubDate>Tue, 01 Dec 2026 20:50:39 +0000</pubDate>
+      <description><![CDATA[Fixes a roughly 9 second wait on every folder move in Zach's setup, the track preset step for sessions made from Zach's template, the Update button and typed start timecode, the click track's meter read into the tempo map, and Resume Setup.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.25.pkg"
-        sparkle:version="51"
-        sparkle:shortVersionString="1.25"
-        sparkle:edSignature="Yr8PdA4TLl7gCB15RApvjSbQ6fNY8CwHMfjtTdvxwgrqgsgwjn5TL/4S/lXK271t33ZhoC5EXDILyDNxyQp8DA=="
-        length="23295133"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.28.pkg"
+        sparkle:version="54"
+        sparkle:shortVersionString="1.28"
+        sparkle:edSignature="0d+2izekgndRIdNklAUeAs6dvFoLRec6eGOJmqqA67CQ4J6olb6Yq0irwQEVYpKjKZ1+v4iXB6O91ZJ9n4ERAA=="
+        length="23302348"
         type="application/octet-stream" />
     </item>
   </channel>
