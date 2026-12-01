@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.23</title>
-      <pubDate>Tue, 01 Dec 2026 19:53:31 +0000</pubDate>
-      <description><![CDATA[Resume Setup after an interrupted setup, the instrument name wins over the track preset's name, Pro Tools' Missing AAX Plugins notice is answered, long track preset menus are scrolled, tracks without a preset (New Track) are placed automatically and can be dragged into folders, several highlighted tracks drag together, the Timecode tab uses the project's frame rate, the timecode field formats digits on Return, the version shows on the opening screen, and a composer MIDI file counts as the tempo map only if it holds tempo or meter events.]]></description>
+      <title>Version 1.25</title>
+      <pubDate>Tue, 01 Dec 2026 20:22:07 +0000</pubDate>
+      <description><![CDATA[Update Preset Changes to Project is in the project bar on every tab; Pro Tools' Missing Files dialog is answered with Skip All then OK; Resume Setup picks up where an interrupted setup stopped; the permissions panel opens only the first time; the Tempo Map tab gets a green tick in Manual mode; setup times are logged.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.23.pkg"
-        sparkle:version="49"
-        sparkle:shortVersionString="1.23"
-        sparkle:edSignature="rGQ0BYj686TTrJEE+njlUmYbId9z4i7MRBtDG5HAktao92P///YBaR24jq+ToEn7HsRVGcZNUkwxD92JWtsUDw=="
-        length="23258592"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.25.pkg"
+        sparkle:version="51"
+        sparkle:shortVersionString="1.25"
+        sparkle:edSignature="Yr8PdA4TLl7gCB15RApvjSbQ6fNY8CwHMfjtTdvxwgrqgsgwjn5TL/4S/lXK271t33ZhoC5EXDILyDNxyQp8DA=="
+        length="23295133"
         type="application/octet-stream" />
     </item>
   </channel>
