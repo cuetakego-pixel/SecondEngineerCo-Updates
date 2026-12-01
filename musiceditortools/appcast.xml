@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.29</title>
-      <pubDate>Tue, 01 Dec 2026 21:03:04 +0000</pubDate>
-      <description><![CDATA[The click track's meter is read from its accents, including changes from one meter to another (4/4 to 3/4 and so on), and written into the tempo map. The Move to... step no longer loses about 9 seconds on every folder move.]]></description>
+      <title>Version 1.30</title>
+      <pubDate>Tue, 01 Dec 2026 21:22:24 +0000</pubDate>
+      <description><![CDATA[The Folder Tracks pane in Track Assign (drag tracks into folders, several at once, with or without a track preset) is now for Sam's projects as well as Zach's, and the app remembers which folder each track preset goes in.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.29.pkg"
-        sparkle:version="55"
-        sparkle:shortVersionString="1.29"
-        sparkle:edSignature="ngOWtMlXNvkQINNDFpSR+O1q4U9Q/eECvLbbK1gKLz2VN9hafA3mTQjvB2zC9zE5A4ZzzJFUnuB6HMQBQTToCA=="
-        length="23329814"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.30.pkg"
+        sparkle:version="56"
+        sparkle:shortVersionString="1.30"
+        sparkle:edSignature="VTD9AC6PBTfH6S0kRtv764hTC9Nyj0tLKesw17CJYnM9ak1iRIqx95PzqdAWFqsOj8/4vAdce46vq4d7MRC9BQ=="
+        length="23327763"
         type="application/octet-stream" />
     </item>
   </channel>
