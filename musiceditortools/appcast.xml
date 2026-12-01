@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.30</title>
-      <pubDate>Tue, 01 Dec 2026 21:22:24 +0000</pubDate>
-      <description><![CDATA[The Folder Tracks pane in Track Assign (drag tracks into folders, several at once, with or without a track preset) is now for Sam's projects as well as Zach's, and the app remembers which folder each track preset goes in.]]></description>
+      <title>Version 1.31</title>
+      <pubDate>Tue, 01 Dec 2026 21:30:36 +0000</pubDate>
+      <description><![CDATA[Fixes the project bar layout after pressing Update Preset Changes to Project (the Update button is now on the first row and Use open session no longer collapses).]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.30.pkg"
-        sparkle:version="56"
-        sparkle:shortVersionString="1.30"
-        sparkle:edSignature="VTD9AC6PBTfH6S0kRtv764hTC9Nyj0tLKesw17CJYnM9ak1iRIqx95PzqdAWFqsOj8/4vAdce46vq4d7MRC9BQ=="
-        length="23327763"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.31.pkg"
+        sparkle:version="57"
+        sparkle:shortVersionString="1.31"
+        sparkle:edSignature="YCMHUrlqpoMkTmJK37RmnQn+5UqNjFHJ0UBQxqaxvcCUJ4+ISkrCJX8NpOBHZqXOR66WooakQ7AncQTMZTV/Aw=="
+        length="23329364"
         type="application/octet-stream" />
     </item>
   </channel>
