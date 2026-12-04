@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.32</title>
-      <pubDate>Thu, 03 Dec 2026 20:55:31 +0000</pubDate>
-      <description><![CDATA[Fixes the Pro Tools context menu not being recognised on macOS 13 (setup stopped at the first track preset), retries the track right-click, lists Pro Tools' windows while waiting for a new session to open, and shows the version in the installer window.]]></description>
+      <title>Version 1.33</title>
+      <pubDate>Fri, 04 Dec 2026 00:38:27 +0000</pubDate>
+      <description><![CDATA[Two fixes for the Pro Tools track menu not being found on macOS 13 (the setup stopped at the first track preset), and clearer messages if it still fails.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.32.pkg"
-        sparkle:version="58"
-        sparkle:shortVersionString="1.32"
-        sparkle:edSignature="v2hJpIzK1T8368plEf+45wC7ZVpAQI08JRUya/j/Xl1bvm8HUnA0GnLdbLNXzukRkXeI88Zoe/mwrFsiyowFCA=="
-        length="23330444"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.33.pkg"
+        sparkle:version="59"
+        sparkle:shortVersionString="1.33"
+        sparkle:edSignature="0FaBbyz6s5rIL+ZpNU0OnGryl8Jqpi6NgSHz6+ZonM1bUaOK8a/Z97uUOXvtKtLa2YY9MP4gr/UTQtK6GLicAw=="
+        length="23624643"
         type="application/octet-stream" />
     </item>
   </channel>
