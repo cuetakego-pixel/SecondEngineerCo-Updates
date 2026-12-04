@@ -6,17 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.33</title>
-      <pubDate>Fri, 04 Dec 2026 00:38:27 +0000</pubDate>
-      <description><![CDATA[Two fixes for the Pro Tools track menu not being found on macOS 13 (the setup stopped at the first track preset), and clearer messages if it still fails.]]></description>
+      <title>Version 1.34</title>
+      <pubDate>Fri, 04 Dec 2026 00:49:47 +0000</pubDate>
+      <description><![CDATA[New: Send Feedback. Choose Send Feedback from the app menu or the Help menu to tell us what went wrong or what you'd like, with screenshots if you can. Cue, file and session names are removed from what is sent, and What's included shows you exactly what goes. Leave an email address only if you'd like a reply. If sending fails, everything you typed is kept.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.33.pkg"
-        sparkle:version="59"
-        sparkle:shortVersionString="1.33"
-        sparkle:edSignature="0FaBbyz6s5rIL+ZpNU0OnGryl8Jqpi6NgSHz6+ZonM1bUaOK8a/Z97uUOXvtKtLa2YY9MP4gr/UTQtK6GLicAw=="
-        length="23624643"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.34.pkg"
+        sparkle:version="60"
+        sparkle:shortVersionString="1.34"
+        sparkle:edSignature="nCScmuR6fYTU4Hd7ClyQiCeEMC0a53FenT2XEsH2TdonGHUUr8mJGmDqDnaGWeepSglPP9EdnVLkGfA0j1SADw=="
+        length="23624616"
         type="application/octet-stream" />
     </item>
   </channel>
