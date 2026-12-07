@@ -6,21 +6,20 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.36</title>
-      <pubDate>Sun, 06 Dec 2026 22:56:31 +0000</pubDate>
-      <description><![CDATA[New for the Sam profile: a CLICK TRACK option in Track Assign. A file named like a click is set to it automatically. Session Setup imports it, makes it inactive and places it just below the template's CLICK track.
+      <title>Version 1.37</title>
+      <pubDate>Mon, 07 Dec 2026 11:07:27 +0000</pubDate>
+      <description><![CDATA[Session Setup now behaves differently for Existing Projects (Sam profile). A project chosen from Existing Project no longer deletes the unused routing for other channel widths and no longer moves the VCAs, whether it works in the open session or makes a session from the template. A New Project does both, as before.
 
-- Session Setup now checks that the delivery's files are still where the app saw them before it starts, and tells you to drop the delivery again if the folder was renamed or moved.
-- Fixed a VCA step that could stop with "is not on screen next to" when a track sat near the bottom of the Pro Tools window.
-- A new tick in Session Setup, Delete unused routing for other channel widths: untick it and Setup Pro Tools Session leaves the other channel widths' tracks alone instead of deleting them.]]></description>
+- The "Delete unused routing for other channel widths" tick is gone: New Project deletes, Existing Project does not.
+- The "Move the VCAs into their folders" tick shows for new projects only.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.36.pkg"
-        sparkle:version="62"
-        sparkle:shortVersionString="1.36"
-        sparkle:edSignature="BYANaTmDYXxO5on4I8nwpeAZdXhurlOwXK+nYKGQTPWdUbfmKpyrtL9jb+gTm+X4J/467f8Ct3KpxIN+tMabBA=="
-        length="23637186"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.37.pkg"
+        sparkle:version="63"
+        sparkle:shortVersionString="1.37"
+        sparkle:edSignature="VZO17UIsMhOt6hJAgPedDMmtY0dEDsQmQSCH9MR4teqlx4rjMKNbJ86eo4cZib6GvZGASJ+IsUbX1IQmnB3MCQ=="
+        length="23638301"
         type="application/octet-stream" />
     </item>
   </channel>
