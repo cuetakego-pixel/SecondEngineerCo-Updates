@@ -6,20 +6,21 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.38</title>
-      <pubDate>Sun, 13 Dec 2026 20:59:28 +0000</pubDate>
-      <description><![CDATA[Ref Check can now measure a single file. Drop one audio file with no stems and it shows the integrated loudness (LUFS), the true peak (dBTP) and the waveform, one lane per channel.
+      <title>Version 1.39</title>
+      <pubDate>Wed, 23 Dec 2026 21:19:52 +0000</pubDate>
+      <description><![CDATA[New: a tick in Session Setup, "Run Strip Silence on the imported audio". It is off until you tick it. It is new and has not yet been run on a real session, so check the clips after the first run.
 
-- Add stems and Check Delivery works as before.
-- 7.1 and 7.1.2 files are read in the order L R C LFE Lss Rss Lsr Rsr (Ltm Rtm), with the LFE left out of the loudness.]]></description>
+- A cue at one tempo stays at one tempo: a few loose beats at the start or end no longer add a tempo change.
+- The key is read from the rough mix even when the tempo comes from a click track.
+- A PERC LO stem goes to the PERC 2 track preset when all the other percussion is on PERC 1.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.38.pkg"
-        sparkle:version="64"
-        sparkle:shortVersionString="1.38"
-        sparkle:edSignature="X7CVmeFFnzJngJSBWDVJEGLSXbXdb4qesB0TEeIZcyYwVqa60GmmpKM8yCsNDenl+oYIdCJN7dSqCuar8GwPCA=="
-        length="23690218"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.39.pkg"
+        sparkle:version="65"
+        sparkle:shortVersionString="1.39"
+        sparkle:edSignature="Mm2OG4xo/zZzHr6iVKzvPj5TCYwaMFCbMabP7xVBO3C0zmmy8NNTz7jJ4k4tJrnpaVL/lwGMnJ6/k8TzeeYqAA=="
+        length="23707402"
         type="application/octet-stream" />
     </item>
   </channel>
