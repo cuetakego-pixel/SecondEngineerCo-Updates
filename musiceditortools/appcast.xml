@@ -6,21 +6,24 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.39</title>
-      <pubDate>Wed, 23 Dec 2026 21:19:52 +0000</pubDate>
-      <description><![CDATA[New: a tick in Session Setup, "Run Strip Silence on the imported audio". It is off until you tick it. It is new and has not yet been run on a real session, so check the clips after the first run.
-
-- A cue at one tempo stays at one tempo: a few loose beats at the start or end no longer add a tempo change.
-- The key is read from the rough mix even when the tempo comes from a click track.
-- A PERC LO stem goes to the PERC 2 track preset when all the other percussion is on PERC 1.]]></description>
+      <title>Version 1.40</title>
+      <pubDate>Wed, 23 Dec 2026 22:38:01 +0000</pubDate>
+      <description><![CDATA[- Session setup adds memory location 1 (IN) and 11 (OUT) at the start and end of the imported audio.
+- Session setup moves Song Start to the start of the audio, so bar 1 is where the music starts. In a session that is already open this also moves the meter, tempo, key and tick-based tracks, so check it on a copy first.
+- Track Assign rows are tinted with the colour of their track preset, with Track Name and Track Preset headings.
+- The Key line in Tempo Map is bigger.
+- The example film name is now LOOK OF FEAR (LOF).
+- Track Assign has a black line between the tracks, and the scroll bars in Blank Checker and Name Changer no longer hide.
+- Name Changer: the counter can be set to the front of the name, as a prefix.
+- Delivery Rename: Project Name starts as your Music Editor Tools project's name.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.39.pkg"
-        sparkle:version="65"
-        sparkle:shortVersionString="1.39"
-        sparkle:edSignature="Mm2OG4xo/zZzHr6iVKzvPj5TCYwaMFCbMabP7xVBO3C0zmmy8NNTz7jJ4k4tJrnpaVL/lwGMnJ6/k8TzeeYqAA=="
-        length="23707402"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.40.pkg"
+        sparkle:version="67"
+        sparkle:shortVersionString="1.40"
+        sparkle:edSignature="Yh/Muqd2JqtQkQ/CzpzQvMH4X2FvPUaPQGBQp50KHdg8XWDI98Dap4sZdA0qcnMTPfnTVfXMh6dOKjD+E5AbDQ=="
+        length="23782921"
         type="application/octet-stream" />
     </item>
   </channel>
