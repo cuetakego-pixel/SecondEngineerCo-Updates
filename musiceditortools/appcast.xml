@@ -6,17 +6,18 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.42</title>
-      <pubDate>Thu, 24 Dec 2026 07:27:41 +0000</pubDate>
-      <description><![CDATA[- New first tool, Project Settings, holds all of a project's setup choices. The other tools show only Update Preset Changes to Project.]]></description>
+      <title>Version 1.43</title>
+      <pubDate>Thu, 24 Dec 2026 07:48:26 +0000</pubDate>
+      <description><![CDATA[- Project Settings shows the full template and track preset names.
+- After you create a new project the app opens Blank Checker.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.42.pkg"
-        sparkle:version="69"
-        sparkle:shortVersionString="1.42"
-        sparkle:edSignature="OZO/miosQLUKNCUOH+JX16E3IKF9mGYkv3MxnxKuVFWozOGiXM5lkcxdjESrOc5V/YNs/p3xryBEZQqXEh8ICQ=="
-        length="23829059"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.43.pkg"
+        sparkle:version="70"
+        sparkle:shortVersionString="1.43"
+        sparkle:edSignature="3UnXxGo6p+YLp7FgdbHSURce6lxDuhKweehqVXoTfXGSuUZ8Qq2lwG59LGhL4sUhsqqHdPUwv4ZSqenrMG16AA=="
+        length="23827971"
         type="application/octet-stream" />
     </item>
   </channel>
