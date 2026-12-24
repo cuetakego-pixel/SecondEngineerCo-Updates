@@ -6,24 +6,19 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.40</title>
-      <pubDate>Wed, 23 Dec 2026 22:38:01 +0000</pubDate>
-      <description><![CDATA[- Session setup adds memory location 1 (IN) and 11 (OUT) at the start and end of the imported audio.
-- Session setup moves Song Start to the start of the audio, so bar 1 is where the music starts. In a session that is already open this also moves the meter, tempo, key and tick-based tracks, so check it on a copy first.
-- Track Assign rows are tinted with the colour of their track preset, with Track Name and Track Preset headings.
-- The Key line in Tempo Map is bigger.
-- The example film name is now LOOK OF FEAR (LOF).
-- Track Assign has a black line between the tracks, and the scroll bars in Blank Checker and Name Changer no longer hide.
-- Name Changer: the counter can be set to the front of the name, as a prefix.
-- Delivery Rename: Project Name starts as your Music Editor Tools project's name.]]></description>
+      <title>Version 1.41</title>
+      <pubDate>Thu, 24 Dec 2026 07:11:00 +0000</pubDate>
+      <description><![CDATA[- Delivery Rename: drop, paste or open a list of stem names and the stem fields are filled in and saved with the project.
+- Use open session now shows on the Session Setup tab only, and the Track Presets button on the Track Assign tab only.
+- New Project starts clean: the audio loaded in the tools is cleared (your files are not touched).]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.40.pkg"
-        sparkle:version="67"
-        sparkle:shortVersionString="1.40"
-        sparkle:edSignature="Yh/Muqd2JqtQkQ/CzpzQvMH4X2FvPUaPQGBQp50KHdg8XWDI98Dap4sZdA0qcnMTPfnTVfXMh6dOKjD+E5AbDQ=="
-        length="23782921"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.41.pkg"
+        sparkle:version="68"
+        sparkle:shortVersionString="1.41"
+        sparkle:edSignature="xq4JDmTNtvTKJDF/sv2ysXWg6shOIyoH/WLYbCzoOneU2Z/55oAjrE5bsNCqg5fnR0f9n+GECPb6+d/aHtmdAQ=="
+        length="23811896"
         type="application/octet-stream" />
     </item>
   </channel>
