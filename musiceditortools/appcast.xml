@@ -6,19 +6,17 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.41</title>
-      <pubDate>Thu, 24 Dec 2026 07:11:00 +0000</pubDate>
-      <description><![CDATA[- Delivery Rename: drop, paste or open a list of stem names and the stem fields are filled in and saved with the project.
-- Use open session now shows on the Session Setup tab only, and the Track Presets button on the Track Assign tab only.
-- New Project starts clean: the audio loaded in the tools is cleared (your files are not touched).]]></description>
+      <title>Version 1.42</title>
+      <pubDate>Thu, 24 Dec 2026 07:27:41 +0000</pubDate>
+      <description><![CDATA[- New first tool, Project Settings, holds all of a project's setup choices. The other tools show only Update Preset Changes to Project.]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.41.pkg"
-        sparkle:version="68"
-        sparkle:shortVersionString="1.41"
-        sparkle:edSignature="xq4JDmTNtvTKJDF/sv2ysXWg6shOIyoH/WLYbCzoOneU2Z/55oAjrE5bsNCqg5fnR0f9n+GECPb6+d/aHtmdAQ=="
-        length="23811896"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.42.pkg"
+        sparkle:version="69"
+        sparkle:shortVersionString="1.42"
+        sparkle:edSignature="OZO/miosQLUKNCUOH+JX16E3IKF9mGYkv3MxnxKuVFWozOGiXM5lkcxdjESrOc5V/YNs/p3xryBEZQqXEh8ICQ=="
+        length="23829059"
         type="application/octet-stream" />
     </item>
   </channel>
