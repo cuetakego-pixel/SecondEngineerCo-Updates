@@ -6,19 +6,22 @@
     <description>Updates to Music Editor Tools</description>
     <language>en</language>
     <item>
-      <title>Version 1.46</title>
-      <pubDate>Tue, 29 Dec 2026 21:15:26 +0000</pubDate>
-      <description><![CDATA[- The UAD plug-ins message is now clicked away during session setup even when Pro Tools is not in front.
-- Works with Pro Tools Developer too: setup no longer says Pro Tools crashed or was quit when that build is the one open.
-- Renamed copies of older Pro Tools versions are handled: setup works with the one that is running.]]></description>
+      <title>Version 1.47</title>
+      <pubDate>Wed, 30 Dec 2026 11:01:14 +0000</pubDate>
+      <description><![CDATA[- New tick on Session Setup: "Include Tempo Map?". It is off until you tick it, and each project remembers it. Unticked, no MIDI is imported.
+- A composer's MIDI file is also found in a MIDI or tempo folder inside the delivery.
+- Resume Setup keeps the earlier log.
+- Zach profile: Song Start is no longer moved.
+- The Half and Double tempo buttons are gone.
+- Changing "Include Tempo Map?" or Strip Silence now lights "Update Preset Changes to Project".]]></description>
       <sparkle:installationType>package</sparkle:installationType>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.46.pkg"
-        sparkle:version="73"
-        sparkle:shortVersionString="1.46"
-        sparkle:edSignature="O5Ki0ZhSUbkCWRAw7asygXR0mGMOo53DgrVwQy82ZW4ywUT9G5cuOmGpjW+EFgh5Z8sO0FKr2H5TluGR+DFaBA=="
-        length="23839276"
+        url="https://updates.secondengineerco.com/musiceditortools/Music-Editor-Tools-Installer-1.47.pkg"
+        sparkle:version="74"
+        sparkle:shortVersionString="1.47"
+        sparkle:edSignature="gWyWDPMap5C2m6FMS3sQrS/1txfk6kFGM1LQDehBzLQJU2aRgwKs5uSNHy5a+nMfwohWWKLdbEnwkCDO7+jjAA=="
+        length="23840796"
         type="application/octet-stream" />
     </item>
   </channel>
